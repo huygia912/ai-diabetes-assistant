@@ -1,0 +1,3 @@
+AI Diabetes Assistant
+Software Project Management course
+Team project using Jira Scrum
